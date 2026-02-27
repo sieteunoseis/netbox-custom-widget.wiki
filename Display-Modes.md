@@ -53,7 +53,7 @@ Best for multi-metric summaries (PRTG-style).
 │  [58]       [1]       [0]       [1]      │
 │  Total   Unresolved  In Prog  Waiting    │
 ├──────────────────────────────────────────┤
-│ ↻ 60s                             ↗  ⚙  │
+│ ↻ 60s                             ↗  ⚙   │
 └──────────────────────────────────────────┘
 ```
 
