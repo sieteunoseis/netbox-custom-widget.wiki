@@ -34,7 +34,7 @@ Best for single metrics with large badges.
 │       Open Tickets          │
 │                             │
 ├─────────────────────────────┤
-│ ↻ 30s                 ↗ ⚙  │
+│ ↻ 30s                 ↗ ⚙   │
 └─────────────────────────────┘
 ```
 
