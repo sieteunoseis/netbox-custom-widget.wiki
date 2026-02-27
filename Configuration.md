@@ -1,5 +1,3 @@
-# Configuration
-
 Endpoints can be created in two ways: **pre-provisioned** via plugin configuration, or **manually** through the NetBox UI.
 
 ## Pre-provisioned Endpoints

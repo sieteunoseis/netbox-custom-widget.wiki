@@ -1,5 +1,3 @@
-# NetBox Custom Widget
-
 A NetBox plugin for configurable dashboard widgets that call external APIs and display results. Inspired by [Homepage's](https://gethomepage.dev/) Custom API widget.
 
 ## Quick Links

@@ -1,5 +1,3 @@
-# Mappings
-
 Mappings define how JSON response data is extracted and displayed. Each endpoint has a `mappings` array containing one or more mapping objects.
 
 ## Mapping Fields

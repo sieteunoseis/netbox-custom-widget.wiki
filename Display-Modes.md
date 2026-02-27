@@ -1,5 +1,3 @@
-# Display Modes
-
 Each endpoint has a `display_mode` that controls how data is rendered in the widget.
 
 ## List

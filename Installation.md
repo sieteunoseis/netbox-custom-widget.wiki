@@ -1,5 +1,3 @@
-# Installation
-
 ## Install from PyPI
 
 ```bash

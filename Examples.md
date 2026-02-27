@@ -1,5 +1,3 @@
-# Examples
-
 Common use cases and configuration recipes.
 
 ## Single Number Widget (Block Mode)

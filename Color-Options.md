@@ -1,5 +1,3 @@
-# Color Options
-
 Each mapping can have a `color` property that controls how values are visually styled. There are three color systems.
 
 ## Adaptive (`"color": "adaptive"`)
