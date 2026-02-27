@@ -121,6 +121,50 @@ Display on-call status with key-value pairs.
 - Items with a color class render as large centered badges
 - Block mode handles both styles in the same widget
 
+## Public API Examples (No Auth Required)
+
+These examples use free public APIs and work out of the box — great for testing the plugin.
+
+### NVD CVE Database (Block Mode)
+
+Display the total number of CVEs in the NIST National Vulnerability Database.
+
+```python
+{
+    'name': 'NVD CVE Database',
+    'url': 'https://services.nvd.nist.gov/rest/json/cves/2.0?resultsPerPage=0',
+    'mappings': [
+        {'field': 'totalResults', 'label': 'Total CVEs', 'format': 'number', 'color': 'danger'},
+    ],
+    'display_mode': 'block',
+    'refresh_interval': 3600,
+    'link': 'https://nvd.nist.gov/',
+}
+```
+
+Returns `{"totalResults": 335075, ...}` — rendered as a large red badge with comma formatting.
+
+### GitHub Repository Stats (Grid Mode)
+
+Display stars, issues, and forks for any public GitHub repository.
+
+```python
+{
+    'name': 'NetBox GitHub',
+    'url': 'https://api.github.com/repos/netbox-community/netbox',
+    'mappings': [
+        {'field': 'stargazers_count', 'label': 'Stars', 'format': 'number', 'color': 'warning'},
+        {'field': 'open_issues_count', 'label': 'Issues', 'format': 'number', 'color': 'danger'},
+        {'field': 'forks_count', 'label': 'Forks', 'format': 'number', 'color': 'primary'},
+    ],
+    'display_mode': 'grid',
+    'refresh_interval': 300,
+    'link': 'https://github.com/netbox-community/netbox',
+}
+```
+
+Works with any public repo — just change the URL path.
+
 ## Windmill Integration
 
 If you use [Windmill](https://www.windmill.dev/) for workflow automation, you can call Windmill job endpoints directly.
