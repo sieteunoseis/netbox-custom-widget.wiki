@@ -13,7 +13,7 @@ Best for key-value pairs and process status monitoring.
 │ ccagent.exe        [ACTIVE] │
 │ mdsproc.exe        [ACTIVE] │
 ├─────────────────────────────┤
-│ ↻ 5s                    ⚙  │
+│ ↻ 5s                    ⚙   │
 └─────────────────────────────┘
 ```
 
